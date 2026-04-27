@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diego Garcia | AS11 Game Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: radial-gradient(circle at top left, #172554, #020617 45%, #000814);
+      color: #f8fafc;
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .nav {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .brand { display: flex; gap: 14px; align-items: center; }
+    .logo { font-size: 34px; }
+    .brand h2 { font-size: 24px; }
+    .brand p { color: #cbd5e1; font-size: 14px; }
+    .links { display: flex; gap: 22px; color: #cbd5e1; font-weight: 700; }
+    .links a:hover { color: #818cf8; }
+    .hero {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 55px 24px 40px;
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 42px;
+      align-items: center;
+    }
+    .tag { color: #818cf8; font-weight: 800; letter-spacing: .04em; margin-bottom: 12px; }
+    h1 { font-size: clamp(44px, 7vw, 72px); line-height: 1.02; margin-bottom: 22px; }
+    .summary { color: #d1d5db; font-size: 18px; max-width: 580px; margin-bottom: 28px; }
+    .button-row { display: flex; flex-wrap: wrap; gap: 14px; }
+    .button {
+      display: inline-block;
+      padding: 14px 20px;
+      border-radius: 12px;
+      font-weight: 800;
+      border: 1px solid rgba(255,255,255,.18);
+    }
+    .primary { background: linear-gradient(135deg, #6366f1, #8b5cf6); }
+    .secondary { background: rgba(15, 23, 42, .65); }
+    .hero-image, .screenshot-grid img {
+      width: 100%;
+      display: block;
+      border-radius: 16px;
+      border: 1px solid rgba(255,255,255,.18);
+      box-shadow: 0 28px 70px rgba(0,0,0,.45);
+    }
+    .section { max-width: 1180px; margin: 0 auto; padding: 48px 24px; }
+    .section-title { text-align: center; margin-bottom: 12px; }
+    .section-title h2 { font-size: 34px; }
+    .section-subtitle { text-align: center; color: #cbd5e1; margin-bottom: 30px; font-size: 17px; }
+    .screenshot-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+    figure { background: rgba(15, 23, 42, .72); border: 1px solid rgba(255,255,255,.14); padding: 16px; border-radius: 18px; }
+    figcaption { color: #d1d5db; padding-top: 12px; font-weight: 700; text-align: center; }
+    .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 28px; }
+    article { background: rgba(15,23,42,.72); padding: 24px; border-radius: 16px; border: 1px solid rgba(255,255,255,.14); }
+    article h3 { color: #a5b4fc; margin-bottom: 8px; font-size: 21px; }
+    article p { color: #d1d5db; }
+    .about-box { background: rgba(15,23,42,.72); border: 1px solid rgba(255,255,255,.14); padding: 28px; border-radius: 18px; color: #d1d5db; font-size: 17px; }
+    footer { text-align: center; padding: 26px; color: #94a3b8; border-top: 1px solid rgba(255,255,255,.1); }
+    @media (max-width: 820px) {
+      .nav { flex-direction: column; align-items: flex-start; }
+      .links { flex-wrap: wrap; }
+      .hero, .screenshot-grid, .feature-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav" id="home">
+    <div class="brand">
+      <span class="logo">🎮</span>
+      <div>
+        <h2>Diego Garcia</h2>
+        <p>Game Developer</p>
+      </div>
+    </div>
+    <div class="links">
+      <a href="#home">Home</a>
+      <a href="#project">Project</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#about">About</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <section>
+      <p class="tag">CS381 - Assignment 11</p>
+      <h1>Multiplayer Physics Game</h1>
+      <p class="summary">
+        A multiplayer 3D physics-based game built in Godot where players can host or join a session and control either a penguin or an eagle. Each player is randomly assigned a character and moves using physics-based controls including acceleration, turning, pitch, and roll. The game uses RigidBody3D for collision-based movement and synchronizes player positions across the network in real time.
+      </p>
+      <div class="button-row">
+        <a class="button primary" href="#screenshots">View Screenshots</a>
+        <a class="button secondary" href="https://github.com/1104-Garcia-Dlego/Game-Portfolio-DG" target="_blank">View on GitHub</a>
+      </div>
+    </section>
+    <img class="hero-image" src="assets/images/gameplay.png" alt="Gameplay screenshot showing eagle in AS11 Godot game" />
+  </header>
+
+  <main>
+    <section id="screenshots" class="section">
+      <div class="section-title"><h2>Gameplay Screenshots</h2></div>
+      <p class="section-subtitle">A look at the AS11 Godot multiplayer game in action.</p>
+      <div class="screenshot-grid">
+        <figure>
+          <img src="assets/images/menu.png" alt="AS11 multiplayer menu with Host and Join options" />
+          <figcaption>Network menu with Host and Join options.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/images/gameplay.png" alt="Eagle player spawned in the AS11 Godot game world" />
+          <figcaption>Player spawned as an eagle in the 3D environment.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="project" class="section">
+      <div class="section-title"><h2>Key Features</h2></div>
+      <div class="feature-grid">
+        <article><h3>Multiplayer</h3><p>Players can host or join sessions using Godot networking.</p></article>
+        <article><h3>Random Characters</h3><p>Players randomly spawn as either a penguin or an eagle.</p></article>
+        <article><h3>Physics Movement</h3><p>RigidBody3D and colliders are used for collision-based movement.</p></article>
+        <article><h3>Real-Time Sync</h3><p>Player position and rotation are synchronized across the network.</p></article>
+        <article><h3>Custom Controls</h3><p>W/S, A/D, R/F, Q/E, and Space control movement and orientation.</p></article>
+        <article><h3>3D Environment</h3><p>The game includes a textured ground plane and skybox.</p></article>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-title"><h2>About This Project</h2></div>
+      <div class="about-box">
+        This portfolio page presents my CS381 Assignment 11 project. The project demonstrates Godot multiplayer setup, networked player spawning, physics-based control, collision handling, and real-time synchronization for player-controlled penguin and eagle characters.
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Diego Garcia</footer>
+</body>
+</html>
